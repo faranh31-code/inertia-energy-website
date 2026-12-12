@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://inertiaenergysolutions.com/</loc><lastmod>2026-12-12</lastmod><priority>1.0</priority></url>
-  <url><loc>https://inertiaenergysolutions.com/docs/Inertia-Energy-Solutions-Company-Profile-Investor-Deck.pdf</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://inertiaenergysolutions.com/docs/Inertia-Energy-Solutions-Investor-Policy-Term-Sheet.pdf</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://inertiaenergysolutions.com/about.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://inertiaenergysolutions.com/services.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://inertiaenergysolutions.com/projects.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://inertiaenergysolutions.com/investors.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://inertiaenergysolutions.com/contact.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://inertiaenergysolutions.com/docs/Inertia-Energy-Solutions-Company-Profile-Investor-Deck.pdf</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://inertiaenergysolutions.com/docs/Inertia-Energy-Solutions-Investor-Policy-Term-Sheet.pdf</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
 </urlset>
